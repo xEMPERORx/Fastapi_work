@@ -1,4 +1,3 @@
-To build a senior-level banking system, we need a **Project Definition Document** that serves as our "North Star." This ensures we aren't just writing code, but building a resilient financial ecosystem.
 
 ## Project Title: **ApexCore Banking API**
 
@@ -61,4 +60,3 @@ We will implement a relational schema that handles the complexity of a real bank
 * **Audit Pass:** The sum of all Ledger entries must always equal the current account balance.
 * **Race Condition Test:** The system must correctly handle 100 simultaneous withdrawal requests that exceed the balance, allowing only the valid ones through.
 
-**Does this project definition capture the "Senior Complexity" you are looking for? If so, I can provide the `requirements.txt` and the first file: `app/db/models.py` to define the database schema.**
